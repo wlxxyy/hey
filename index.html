@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>FREE ROBUX</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body{
+      margin:0;
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      background:black;
+      overflow:hidden;
+      font-family:Arial;
+    }
+
+    h1{
+      color:white;
+      font-size:40px;
+      text-align:center;
+      padding:20px;
+      text-shadow:0 0 10px black;
+      user-select:none;
+    }
+  </style>
+</head>
+
+<body id="bg" onclick="start()">
+
+<h1>CLICK ANYWHERE FOR FREE ROBUX</h1>
+
+<audio id="sound" loop>
+  <source src="sound.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+let started = false;
+
+function randomColor(){
+  return '#' + Math.floor(Math.random()*16777215).toString(16);
+}
+
+function start(){
+
+  if(started) return;
+  started = true;
+
+  let audio = document.getElementById("sound");
+
+  audio.play();
+
+  setInterval(() => {
+    document.getElementById("bg").style.background = randomColor();
+  }, 80);
+}
+</script>
+
+</body>
+</html>
